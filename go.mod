@@ -1,4 +1,4 @@
-module github.com/pavelanni/leanagents
+module github.com/pavelanni/leanagents-dev
 
 go 1.26.3
 
