@@ -16,11 +16,12 @@ showReadingTime: false
 | **Organization** | [M64](https://m64.io/)                                      |
 | **Repository**   | [M64GitHub/WireClaw](https://github.com/M64GitHub/WireClaw) |
 | **Website**      | [wireclaw.io](https://wireclaw.io/)                         |
+| **Status**       | Quiet, last commit in February 2026 (checked December 2026) |
 
 ## Key features
 
 - Compiled to bare-metal C++
-- Runs on a $5 ESP32-S3 chip at 0.5 W
+- Runs on ESP32-S3, ESP32-C6, and ESP32-C3 chips
 - Accessible via Telegram, serial, or NATS
 - Remembers across reboots
 

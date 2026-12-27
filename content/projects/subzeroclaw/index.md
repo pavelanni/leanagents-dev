@@ -15,6 +15,7 @@ showReadingTime: false
 | **Organization** | [GenLayer Labs](https://genlayer.com) |
 | **Repository** | [genlayerlabs/subzeroclaw](https://github.com/genlayerlabs/subzeroclaw) |
 | **Website** | [subzeroclaw.com](https://subzeroclaw.com/) |
+| **Status** | Active (checked December 2026) |
 
 ## Key features
 

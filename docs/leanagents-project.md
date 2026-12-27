@@ -61,7 +61,7 @@ constraint — the runtime must be as small as possible:
 
 | Track      | Environment                  | Constraint                  | Example projects             |
 | ---------- | ---------------------------- | --------------------------- | ---------------------------- |
-| Scale out  | Kubernetes, OpenShift, cloud | Memory cost × 1000s of pods | DocsClaw, ZeroClaw, PicoClaw |
+| Scale out  | Kubernetes, OpenShift, cloud | Memory cost × 1000s of pods | Tarvik, ZeroClaw, PicoClaw   |
 | Scale down | Microcontrollers, edge, IoT  | Physical RAM limits (KiB)   | ESP-Claw                     |
 
 The principles below apply to both. A 10 MiB Go agent on
@@ -101,11 +101,13 @@ Five principles for production-grade agent runtimes:
 
 ## Member projects
 
-### DocsClaw
+### Tarvik
+
+Formerly DocsClaw.
 
 - **Language:** Go
-- **Repository:** https://github.com/redhat-et/docsclaw
-- **Website:** https://docsclaw.dev
+- **Repository:** https://github.com/redhat-et/tarvik
+- **Website:** https://tarvik.dev
 - **Focus:** ConfigMap-driven agent runtime for OpenShift/K8s
 - **Footprint:** ~10 MiB per pod
 - **Key features:** A2A protocol, OCI skill delivery via
@@ -117,10 +119,10 @@ Five principles for production-grade agent runtimes:
 
 - **Language:** Rust
 - **Repository:** https://github.com/zeroclaw-labs/zeroclaw
-- **Website:** https://www.zeroclawlabs.ai/
+- **Website:** https://www.zeroclaw.com/
 - **Focus:** A provider-agnostic agent runtime with 30+ channels
   (Discord, Telegram, Matrix, email, voice, etc.)
-- **Organization:** ZeroClaw Labs (https://zeroclawlabs.ai)
+- **Organization:** ZeroClaw Labs (https://www.zeroclaw.com/)
 
 ### PicoClaw
 
@@ -208,7 +210,7 @@ Projects submit a YAML file to the registry:
 
 ```yaml
 # Scale-out example
-project: docsclaw
+project: tarvik
 track: scale-out
 language: go
 version: 0.7.0
@@ -291,7 +293,7 @@ measurements:
 2. Create the repository (github.com/leanagents or similar)
 3. Write the landing page (Hugo, Astro, or plain HTML)
 4. Publish the manifesto as a standalone document
-5. Submit DocsClaw as the first registry entry
+5. Submit Tarvik as the first registry entry
 6. Add `/llms.txt` and `/llms-full.txt`
 7. Write a blog post announcing the project (cross-post to
    LinkedIn, dev.to, Reddit r/kubernetes)
@@ -311,7 +313,7 @@ measurements:
 - **ESP-IDF** — Espressif's development framework; ESP-Claw
   builds on it to bring agent capabilities to ESP32 chips
 - **MCP** — Model Context Protocol is emerging as the standard
-  tool interface across both tracks; ESP-Claw and DocsClaw
+  tool interface across both tracks; ESP-Claw and Tarvik
   both support it
 
 ## Open questions

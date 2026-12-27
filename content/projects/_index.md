@@ -14,6 +14,6 @@ are practical today.
 {{< /lead >}}
 
 {{< alert >}}
-**Building a lean agent runtime?** [Open an issue](https://github.com/pavelanni/leanagents/issues/new)
+**Building a lean agent runtime?** [Open an issue](https://github.com/pavelanni/leanagents-dev/issues/new)
 to add your project to the registry.
 {{< /alert >}}

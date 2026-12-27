@@ -1,12 +1,17 @@
 ---
 title: "OpenFang"
 description: "Open-source agent operating system built from scratch in Rust"
-summary: "A full operating system for autonomous agents. Not a chatbot framework. Not a Python wrapper. Built from scratch in Rust."
+summary: "Archived. A full operating system for autonomous agents. Not a chatbot framework. Not a Python wrapper. Built from scratch in Rust."
 tags: ["rust", "agent-os", "scale-out"]
 showDate: false
 showAuthor: false
 showReadingTime: false
 ---
+
+{{< alert >}}
+**This project is archived.** Its GitHub repository is read-only. The last
+code change and release (v0.6.9) were in May 2026.
+{{< /alert >}}
 
 | | |
 | --- | --- |
@@ -15,6 +20,7 @@ showReadingTime: false
 | **Organization** | [RightNow Research Lab](https://www.rightnowai.co/) |
 | **Repository** | [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) |
 | **Website** | [openfang.sh](https://openfang.sh) |
+| **Status** | Archived (checked December 2026) |
 
 ## Key features
 

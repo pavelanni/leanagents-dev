@@ -54,9 +54,9 @@ infrastructure-level (hard to bypass).
 OpenShift consumes 200-500 MiB of memory. Running 100 agents
 costs 50 GiB of cluster memory. Running 1,000 is impractical.
 
-## What DocsClaw does differently
+## What Tarvik does differently
 
-DocsClaw is a lightweight agentic runtime built in Go for
+Tarvik (formerly DocsClaw) is a lightweight agentic runtime built in Go for
 Kubernetes and OpenShift. It treats the agent problem as an
 infrastructure challenge.
 
@@ -66,16 +66,17 @@ infrastructure challenge.
   runtimes)
 - Single static binary, no runtime dependencies
 - Starts in milliseconds
-- 50x more agents on the same cluster resources
+- 400 agents on two OpenShift workers that hold 24 OpenCode agents
+  ([measured](https://leanagents.dev/benchmarks/))
 
 ### Constrained by design
 
-- No shell access for the agent (tools are compiled in, not
-  installed)
+- Shell access only if the admin enables the tool (tools are
+  compiled in, not installed)
 - No package manager. The agent can't expand its own
   capabilities.
-- No curl or wget. Network access is limited to configured
-  tools.
+- Network access can be limited from outside the agent, for
+  example with an OpenShell sandbox.
 - Agent personality (system prompt, skills, tool allowlist)
   defined in a Kubernetes ConfigMap. The admin controls what the
   agent can do.
@@ -109,17 +110,16 @@ summarization agent for the legal team should not be able to
 install Python packages. An HR policy reviewer should not have
 shell access.
 
-DocsClaw starts with a minimal agent and adds only the
+Tarvik starts with a minimal agent and adds only the
 capabilities it needs, as auditable, signed skill images.
 You treat the agent runtime like infrastructure: small,
 constrained, auditable, deployable at scale on OpenShift.
 
 ## By the numbers
 
-| Metric            | Python frameworks          | DocsClaw              |
+| Metric            | Python frameworks          | Tarvik                |
 | ----------------- | -------------------------- | --------------------- |
 | Pod memory        | ~200-300 MiB               | ~10 MiB               |
-| Agents per 50 GiB | ~100                       | ~5,000                |
 | Runtime deps      | Python, pip, OS packages   | None (static binary)  |
 | Startup time      | Seconds                    | Milliseconds          |
 | Attack surface    | Shell, network, filesystem | Configured tools only |
@@ -131,16 +131,15 @@ Agents today are built for engineers. Bringing agents to every
 team in the enterprise requires a runtime as manageable and
 auditable as a container.
 
-At 10 MiB per agent, you can run 5,000 specialized agents on
-the same cluster that holds 100 Python-based agents. The
-economics shift from "one big agent for everyone" to "the right
+In our benchmark, two OpenShift workers ran 24 agents with
+OpenCode or 400 with Tarvik. The economics shift from "one big agent for everyone" to "the right
 agent for each team."
 
-The agent runtime has no curl, no Python, no package manager,
-no shell. The attack surface is what the admin configures in a
+The release image has no Python and no package manager, and the
+shell tool is optional. The attack surface is what the admin configures in a
 ConfigMap.
 
-DocsClaw pairs a lightweight runtime with a skill distribution
+Tarvik pairs a lightweight runtime with a skill distribution
 system (skillimage.dev). Skills are packaged, signed, and
 distributed like container images, using a supply chain model
 that enterprises already operate.

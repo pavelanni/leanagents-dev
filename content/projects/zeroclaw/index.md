@@ -12,9 +12,10 @@ showReadingTime: false
 | --- | --- |
 | **Language** | Rust |
 | **Track** | Scale out |
-| **Organization** | [ZeroClaw Labs](https://zeroclawlabs.ai) |
+| **Organization** | [ZeroClaw Labs](https://www.zeroclaw.com/) |
 | **Repository** | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) |
-| **Website** | [zeroclawlabs.ai](https://www.zeroclawlabs.ai/) |
+| **Website** | [zeroclaw.com](https://www.zeroclaw.com/) |
+| **Status** | Active (checked December 2026) |
 
 ## Key features
 
@@ -25,7 +26,7 @@ showReadingTime: false
 
 <div class="cta-row">
 
-{{< button href="https://www.zeroclawlabs.ai/" target="_blank" >}}
+{{< button href="https://www.zeroclaw.com/" target="_blank" >}}
 Visit website
 {{< /button >}}
 
