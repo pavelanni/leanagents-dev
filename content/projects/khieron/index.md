@@ -14,6 +14,7 @@ showReadingTime: false
 | **Track** | Kubernetes-native |
 | **Organization** | [Khieron](https://github.com/khieron) |
 | **Repository** | [khieron/khieron](https://github.com/khieron/khieron) |
+| **Status** | Active (checked December 2026) |
 
 ## Key features
 
@@ -26,6 +27,7 @@ showReadingTime: false
 - Supports Gemini, Claude, or self-hosted models via ADK
 - UBI 9 minimal image under 265 MB, non-root execution,
   scoped ServiceAccounts per Skill
+- MCP servers as tools, configured through a ConfigMap
 - Token usage tracking and automatic Skill pausing on
   persistent failures
 

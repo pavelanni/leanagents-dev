@@ -16,6 +16,7 @@ showReadingTime: false
 | **Organization** | [Espressif Systems](https://www.espressif.com/)             |
 | **Repository**   | [espressif/esp-claw](https://github.com/espressif/esp-claw) |
 | **Website**      | [esp-claw.com](https://esp-claw.com/en)                     |
+| **Status**       | Active (checked December 2026)                              |
 
 ## Key features
 

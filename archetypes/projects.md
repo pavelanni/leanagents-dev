@@ -19,6 +19,7 @@ showReadingTime: false
 | **Organization** | |
 | **Repository** | |
 | **Website** | |
+| **Status** | |
 
 ## Key features
 
