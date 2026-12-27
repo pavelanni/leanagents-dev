@@ -9,6 +9,11 @@ pageRef = "journey"
 weight = 15
 
 [[main]]
+name = "Benchmarks"
+pageRef = "benchmarks"
+weight = 18
+
+[[main]]
 name = "Projects"
 pageRef = "projects"
 weight = 20
@@ -16,5 +21,5 @@ weight = 20
 [[main]]
 pre = "github"
 name = ""
-url = "https://github.com/pavelanni/leanagents"
+url = "https://github.com/pavelanni/leanagents-dev"
 weight = 30

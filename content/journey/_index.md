@@ -71,12 +71,14 @@ running at scale.
 | **Access** | Full machine access | Configured tools only |
 | **Runtime** | Python, Node.js, full standard library | Compiled, minimal, static binary |
 | **Footprint** | ~200--300 MiB | ~10 MiB |
-| **Density** | ~100 per 50 GiB | ~5,000 per 50 GiB |
+| **Density** | 24 on two workers (OpenCode) | 400 on two workers (Tarvik) |
 | **Skill delivery** | `pip install`, `git clone` | Signed OCI images |
-| **Examples** | Claude Code, Cursor, Goose | DocsClaw, ZeroClaw, OpenFang |
+| **Examples** | Claude Code, Cursor, Goose | Tarvik, ZeroClaw, PicoClaw |
 
 Developer agents don't disappear when production agents arrive.
-They remain essential tools for the engineers who design, build,
+If you run one or two agents on your laptop, an all-powerful universal
+agent is the right choice, and its footprint hardly matters. Developer
+agents also remain essential tools for the engineers who design, build,
 and test the workflows that production agents execute. A developer
 uses Claude Code to prototype an agent workflow, then deploys a
 lean agent to run that workflow in production --- just as a
@@ -91,15 +93,17 @@ organization --- each serving different teams, different roles,
 different compliance requirements --- you need a runtime built for
 that context.
 
-**Minimal footprint.** At 10 MiB per agent, you can run 5,000
-specialized agents on the same cluster resources that hold 100
-developer agents. That changes the economics from "one big agent
-for everyone" to "the right agent for each team."
+**Minimal footprint.** In our [benchmarks](/benchmarks/), two OpenShift
+workers ran 24 OpenCode agents or 400 Tarvik agents. A single shared
+server also fits many more lean agents, so this is not only about
+clusters. It changes the economics from "one big agent for everyone" to
+"the right agent for each team."
 
-**Constrained by design.** A compiled agent runtime has no shell,
-no package manager, no ability to expand its own capabilities. The
-attack surface is what the administrator configures --- not what an
-adversarial prompt can discover.
+**Constrained by design.** A lean agent gets only the tools that its
+task needs, in an image without a package manager. If it only reads
+and writes documents, it doesn't get a shell tool. The attack surface
+is what the administrator configures --- not what an adversarial prompt
+can discover.
 
 **Infrastructure-grade delivery.** Skills are packaged, versioned,
 and signed --- distributed through the same supply chain enterprises

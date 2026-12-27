@@ -8,7 +8,7 @@ displayName = "EN"
 isoCode = "en"
 rtl = false
 dateFormat = "2 January 2006"
-description = "Resource-efficient AI agent runtimes. From 9 MiB on Kubernetes to 180 KiB on an ESP32."
+description = "Resource-efficient AI agent runtimes. From 10 MiB on Kubernetes to 180 KiB on an ESP32."
 
 [params.author]
 name = "Lean Agents Community"

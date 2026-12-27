@@ -30,13 +30,12 @@ to disappear.
 > An embedded agent should fit in the device's available RAM.
 > Don't waste resources on the caller.
 
-The LLM is the workload. The runtime is plumbing. When a single
-Python-based agent pod consumes 200--500 MiB, you can fit maybe
-five agents per gigabyte of cluster memory. A Go agent at 10 MiB
-fits fifty. A C agent at 200 KiB fits five thousand.
+The LLM is the workload. The runtime is plumbing. In our
+[benchmarks](/benchmarks/), the same two OpenShift workers ran 24
+agents with OpenCode or 400 with Tarvik, a lean runtime written in Go.
 
-This matters in two directions. In the data center, memory cost
-multiplied by thousands of pods determines whether per-user agents
+This matters in two directions. In the data center, memory and
+CPU multiplied by thousands of pods determine whether per-user agents
 are economically viable. On a microcontroller with 520 KiB of RAM,
 a large runtime does not just waste resources --- it physically
 cannot fit.
@@ -140,6 +139,6 @@ minimal, and observable, it belongs in the
 [project registry](/projects/).
 
 {{< alert >}}
-**Want to add your project?** [Open an issue](https://github.com/pavelanni/leanagents/issues/new)
+**Want to add your project?** [Open an issue](https://github.com/pavelanni/leanagents-dev/issues/new)
 on our GitHub repository.
 {{< /alert >}}
